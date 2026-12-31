@@ -1,5 +1,5 @@
 {
-  "contentSha256": "3fd3466d20ec7c3c20c66bc7f76f51c5a415bd09e7340c6c8d94a2a69ae6f77e",
+  "contentSha256": "55d98275326a059b42fd500fbee3cec6c0dfd1a6ca66140edb88a7b3c1303b34",
   "files": [
     {
       "mode": "100644",
@@ -28,24 +28,24 @@
     {
       "mode": "100644",
       "path": "references/architecture_decision_records.md",
-      "sha256": "9cbc68b3dbe2f4bbe7b0fcef1d93b07fa3419a5762e4a0c8ae94aa34daa9f67b",
-      "size": 8716,
+      "sha256": "c592b04eadb5f3505c5ae72afbcd036f956aff92d64ae6782fff647fdf709633",
+      "size": 9099,
       "sourcePath": "c-level-advisor/skills/cto-advisor/references/architecture_decision_records.md",
       "transformed": false
     },
     {
       "mode": "100644",
       "path": "references/engineering_metrics.md",
-      "sha256": "f91562f6c0b29137092be44a1759c078298528d3598d7ce0222fc72a05706e68",
-      "size": 12365,
+      "sha256": "e9febeb64d881e6d17302f384dc1c61c33c2b9cce33082eea36af3372cecea5b",
+      "size": 12765,
       "sourcePath": "c-level-advisor/skills/cto-advisor/references/engineering_metrics.md",
       "transformed": false
     },
     {
       "mode": "100644",
       "path": "references/technology_evaluation_framework.md",
-      "sha256": "0ae857e7046b50df528802037c9c417c6b5f1da3ce0879ca31528fda300a554a",
-      "size": 9875,
+      "sha256": "4130c5ef8881e2fce5ae46df5ec0c6c3ec9b720427901181a9b67b02ced9f92b",
+      "size": 10337,
       "sourcePath": "c-level-advisor/skills/cto-advisor/references/technology_evaluation_framework.md",
       "transformed": false
     },
@@ -70,9 +70,9 @@
   "protocolCommit": "b078bb8996405fe980c384136f6ed9226cbf2489",
   "protocolSourcePath": "c-level-advisor/skills/agent-protocol/SKILL.md",
   "schemaVersion": 1,
-  "skillCommit": "6278f7302d5e2e27943ed34fb4e9f7058dda9b1b",
-  "skillCommitDate": "2026-11-03T09:11:02Z",
-  "sourceCommit": "c85b17e1fb621ba760478baaacc4fcb9be225e74",
+  "skillCommit": "766b270f9e09412ffc2c9fd48c04ff0446666fcf",
+  "skillCommitDate": "2026-12-31T07:39:39Z",
+  "sourceCommit": "7c0ac67af0f9f4043685519f9913c84b31fc658e",
   "sourceFiles": [
     {
       "mode": "100644",
@@ -94,20 +94,20 @@
     },
     {
       "mode": "100644",
-      "sha256": "9cbc68b3dbe2f4bbe7b0fcef1d93b07fa3419a5762e4a0c8ae94aa34daa9f67b",
-      "size": 8716,
+      "sha256": "c592b04eadb5f3505c5ae72afbcd036f956aff92d64ae6782fff647fdf709633",
+      "size": 9099,
       "sourcePath": "c-level-advisor/skills/cto-advisor/references/architecture_decision_records.md"
     },
     {
       "mode": "100644",
-      "sha256": "f91562f6c0b29137092be44a1759c078298528d3598d7ce0222fc72a05706e68",
-      "size": 12365,
+      "sha256": "e9febeb64d881e6d17302f384dc1c61c33c2b9cce33082eea36af3372cecea5b",
+      "size": 12765,
       "sourcePath": "c-level-advisor/skills/cto-advisor/references/engineering_metrics.md"
     },
     {
       "mode": "100644",
-      "sha256": "0ae857e7046b50df528802037c9c417c6b5f1da3ce0879ca31528fda300a554a",
-      "size": 9875,
+      "sha256": "4130c5ef8881e2fce5ae46df5ec0c6c3ec9b720427901181a9b67b02ced9f92b",
+      "size": 10337,
       "sourcePath": "c-level-advisor/skills/cto-advisor/references/technology_evaluation_framework.md"
     },
     {
